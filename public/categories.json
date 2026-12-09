@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1,
+    "title": "Rey o reina de los stickers",
+    "nominees": [
+      {
+        "id": "1-1",
+        "name": "Luis Guillermo Luque Condori",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/30.webp"
+      },
+      {
+        "id": "1-2",
+        "name": "Annie Dayane Condori Quispe",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/14.webp"
+      },
+      {
+        "id": "1-3",
+        "name": "Jeans Anthony Ajra Huacso",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/27.webp"
+      },
+      {
+        "id": "1-4",
+        "name": "Brett Roselly Nina Choquecondo",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/20.webp"
+      },
+      {
+        "id": "1-5",
+        "name": "Franco Antony Felipe Arellano Huaraya",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/22.webp"
+      },
+      {
+        "id": "1-6",
+        "name": "Carlos Daniel Mendoza Condori",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/64.webp"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Noticiero 180",
+    "nominees": [
+      {
+        "id": "2-1",
+        "name": "Darwin Gualberto Bellido Condori",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/35.webp"
+      },
+      {
+        "id": "2-2",
+        "name": "Franco Antony Felipe Arellano Huaraya",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/22.webp"
+      },
+      {
+        "id": "2-3",
+        "name": "Pamela Emily Cutipa Pimentel",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/11.webp"
+      },
+      {
+        "id": "2-4",
+        "name": "Eva Raquel Valdivia Valeriano",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/48.webp"
+      },
+      {
+        "id": "2-5",
+        "name": "Milagros Angelita Salinas Tapia",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/23.webp"
+      },
+      {
+        "id": "2-6",
+        "name": "Wilson Jonathan Arcata Arias",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/39.webp"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Premio Óscar al drama",
+    "nominees": [
+      {
+        "id": "3-1",
+        "name": "Alberto Adymon Mango Pumaleque",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/21.webp"
+      },
+      {
+        "id": "3-2",
+        "name": "Annie Dayane Condori Quispe",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/14.webp"
+      },
+      {
+        "id": "3-3",
+        "name": "Milagros Angelita Salinas Tapia",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/23.webp"
+      },
+      {
+        "id": "3-4",
+        "name": "Eliezer Habacuc Mamani Quispe",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/16.webp"
+      },
+      {
+        "id": "3-5",
+        "name": "Maria Fernanda Condori Nuñez",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": null
+      },
+      {
+        "id": "3-6",
+        "name": "Sergio Antonio Vilca Guevara",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/71.webp"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Líder que deja huella",
+    "nominees": [
+      {
+        "id": "4-1",
+        "name": "Arles Melvin Carrasco Choque",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": null
+      },
+      {
+        "id": "4-2",
+        "name": "Annie Dayane Condori Quispe",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/14.webp"
+      },
+      {
+        "id": "4-3",
+        "name": "Jeans Anthony Ajra Huacso",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/27.webp"
+      },
+      {
+        "id": "4-4",
+        "name": "Pamela Emily Cutipa Pimentel",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/11.webp"
+      },
+      {
+        "id": "4-5",
+        "name": "Luz Maura Coyla Mamani",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/15.webp"
+      },
+      {
+        "id": "4-6",
+        "name": "Franco Antony Felipe Arellano Huaraya",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/22.webp"
+      },
+      {
+        "id": "4-7",
+        "name": "Ainara Idanna Toledo Alvarez",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/10.webp"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Talento revelación",
+    "nominees": [
+      {
+        "id": "5-1",
+        "name": "Guillermo Jair Cruzado Gomez",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/40.webp"
+      },
+      {
+        "id": "5-2",
+        "name": "Serapio Cabrera Solís",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/34.webp"
+      },
+      {
+        "id": "5-3",
+        "name": "Traudelth Caroline Calderón Antezana",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/45.webp"
+      },
+      {
+        "id": "5-4",
+        "name": "Ashly Rouss Calcina Mantari",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/13.webp"
+      },
+      {
+        "id": "5-5",
+        "name": "Shirley Diana Lopez Huamani",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": null
+      },
+      {
+        "id": "5-6",
+        "name": "Franklin Wilmer Calcina Soto",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/51.webp"
+      },
+      {
+        "id": "5-7",
+        "name": "Jassmin Fiorela Zapana Campos",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/1.webp"
+      },
+      {
+        "id": "5-8",
+        "name": "Pablo Adriano Solis Rodriguez",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/4.webp"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Premio al más amarillo",
+    "nominees": [
+      {
+        "id": "6-1",
+        "name": "Johan Jeremy Yucra Ticona",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/19.webp"
+      },
+      {
+        "id": "6-2",
+        "name": "Annie Dayane Condori Quispe",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/14.webp"
+      },
+      {
+        "id": "6-3",
+        "name": "Traicy Lourdes Humpire Vilca",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/66.webp"
+      },
+      {
+        "id": "6-4",
+        "name": "Melany Danushka Ramos Fuentes",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/61.webp"
+      },
+      {
+        "id": "6-5",
+        "name": "Yordan Ccaso Espedilla",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/36.webp"
+      },
+      {
+        "id": "6-6",
+        "name": "Pamela Emily Cutipa Pimentel",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/11.webp"
+      },
+      {
+        "id": "6-7",
+        "name": "Jazmin Alisson Santos Chata",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/47.webp"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Show del año",
+    "nominees": [
+      {
+        "id": "7-1",
+        "name": "Annie Dayane Condori Quispe",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/14.webp"
+      },
+      {
+        "id": "7-2",
+        "name": "Milagros Angelita Salinas Tapia",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/23.webp"
+      },
+      {
+        "id": "7-3",
+        "name": "Franklin Wilmer Calcina Soto",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/51.webp"
+      },
+      {
+        "id": "7-4",
+        "name": "Sergio Antonio Vilca Guevara",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/71.webp"
+      },
+      {
+        "id": "7-5",
+        "name": "Carlos Daniel Mendoza Condori",
+        "description": "Nominación recibida para esta categoría.",
+        "photo": "/photos/64.webp"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Frase del año",
+    "nominees": [
+      {
+        "id": "8-1",
+        "name": "«YALAZAAAAAAAAAA».",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      },
+      {
+        "id": "8-2",
+        "name": "Pose Mila xd",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      },
+      {
+        "id": "8-3",
+        "name": "\"Hola hermano\"",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      },
+      {
+        "id": "8-4",
+        "name": "Lo que no se mide no se mejora",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      },
+      {
+        "id": "8-5",
+        "name": "\"Pose Milu\" JAJAAJAJ",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Momento más épico",
+    "nominees": [
+      {
+        "id": "9-1",
+        "name": "La gran carrera de patitos de TICS.",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      },
+      {
+        "id": "9-2",
+        "name": "Despedida de las mentorías",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      },
+      {
+        "id": "9-3",
+        "name": "Juego Wilson con cartas de poker XDD",
+        "description": "Contexto pendiente de validación.",
+        "photo": null
+      }
+    ]
+  }
+]
